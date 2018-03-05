@@ -2,7 +2,8 @@
 | column name   | date type     | details                   |
 | ------------- |:------------- | :-------------------------|
 | id            | integer       | not null, primary key     |
-| username      | string        | not null, indexed         |
+| firstname     | string        | not null, indexed         |
+| lastname      | string        | not null, indexed         |
 | email         | string        | not null, indexed, unique |
 | img_url       | string        | not null                  |
 | session_token | string        | not null, indexed, unique |
