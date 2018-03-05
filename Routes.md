@@ -5,29 +5,30 @@
 * /feed
 ### Users:
 * /api/users/:userId
-* /api/pins/new - create a pin
-* /api/pins/:pinId - show pin
-* /api/pins/:pinId/edit - update pin
-### Board:
-* /api/board/new - create a board
-* /api/boards/:boardId - show board
-* /api/boards/:boardId/edit - update board
+### Items
+* /api/items/new - create a pin
+* /api/items/:itemId - show pin
+* /api/items/:itemId/edit - update pin
+### Collection:
+* /api/collection/new - create a board
+* /api/collections/:collectionId - show board
+* /api/collections/:collectionId/edit - update board
 
 # Backend:
 ### Users:
 * GET /api/users - returns user information for the user search feature
 * POST /api/users - sign up
 
-### Pins:
-* GET /api/pins - returns all pins
-* GET /api/pins/:id - returns a pin
-* POST /api/pins - creates a pin
-* PATCH /api/pins/:id - edit a pin
-* DELETE /api/pins/:id - remove a pin
+### Items:
+* GET /api/items - returns all items
+* GET /api/items/:id - returns a item
+* POST /api/items - creates a item
+* PATCH /api/items/:id - edit a item
+* DELETE /api/items/:id - remove a item
 
-### Boards:
-* GET /api/boards - returns all boards
-* GET /api/boards/:id - returns a board
-* POST /api/boards - creates a board
-* PATCH /api/boards/:id - edit a board
-* DELETE /api/boards/:id - remove a board
+### Collections:
+* GET /api/collections - returns all collections
+* GET /api/collections/:id - returns a collection
+* POST /api/collections - creates a collection
+* PATCH /api/collections/:id - edit a collection
+* DELETE /api/collections/:id - remove a collection
