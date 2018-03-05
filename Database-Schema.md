@@ -25,11 +25,11 @@ collection_id, integer<br />
 timestamps<br />
 
 ## Join Tables<br />
-<br />
-### users to boards<br />
+
+### Users to boards<br />
 author_id, integer<br />
 collection_id, integer<br />
-<br />
-### collections to items<br />
+
+### Collections to items<br />
 collection_id, integer<br />
 item_id, integer <br />
