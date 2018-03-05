@@ -12,6 +12,7 @@
 
 * references Users Table
 <br />
+
 * has_many followings, collections, referenced by Users Table
 * has_many items through collections, referenced by Collections Table
 <br />
@@ -27,6 +28,7 @@
 | updated_at    | datetime      | not null                  |
 
 <br />
+
 * has_many items, referenced by Items Table
 <br />
 
