@@ -24,35 +24,35 @@ App
 - ViewOptionsButtonsContainer
   - ViewOptionsButtonsIndex
     - ViewOptionsButtons
-  - BoardsContainer
-    - BoardIndex
-      - BoardItem
-  - PinsContainer
-    - PinsIndex
-      - PinItem
+  - CollectionsContainer
+    - CollectionsIndex
+      - CollectionsItem
+  - ItemsContainer
+    - ItemIndex
+      - ItemToCollect
 
-## Feed/Profile
-- PinsContainer
-  - PinsIndex
-    - PinItem
+## Feed
+- ItemsContainer
+  - ItemIndex
+    - ItemToCollect
 
-## Board Show Page
-- BoardInfoContainer
-  - BoardInfoItems
-- PinContainer
-  - PinsIndex
-    - PinItem
+## Collection Show Page
+- CollectionInfoContainer
+  - CollectionInfoItems
+- ItemsContainer
+  - ItemIndex
+    - ItemToCollect
 
 
-## Pin Show Page
+## ItemToCollect Show Page
 - ImageContainer
   - ImageInfoItems
 
-## Edit Pin Page
-- EditPinFormContainer
-  - EditPinForm
+## Edit ItemToCollect Page
+- EditItemFormContainer
+  - EditItemForm
 
-## Repin Page
+If collecting an item:
 - RepinFormContainer
   - RepinForm
     - PinImageContainer
@@ -60,22 +60,22 @@ App
     - BoardTitleIndex
       - BoardTitles
 
-## Create Pin Page
-- CreatePinFormContainer
-  - CreatePinForm
+If creating an item:
+- CreateItemFormContainer
+  - CreateItemForm
   - ImageUploadContainer
   - ImageInfoContainer
 
-## Pin/User Search
+## Item/User Search
 - SearchBarContainer
   - SearchBarForm
   - SearchResultsIndex
     - SearchResultsItem
 
 ## Follows/Followers Page
-- RelationshipInfoContainer
-  - Follows/FollowersNumbers
-  - ProfilePic
+- UserInfoContainer
+  - InfoItems
+  - PictureItem
   - ViewOptionsButtonsContainer
     - ViewOptionsButtonsIndex
       - ViewOptionsButtons
@@ -83,7 +83,7 @@ App
 - FollowsContainer
   - FollowsIndex
     - FollowsItem
-### if view option is boards
-- BoardsContainer
-  - BoardIndex
-    - BoardItem
+### if view option is collections
+- CollectionsContainer
+  - CollectionsIndex
+    - CollectionsItem
