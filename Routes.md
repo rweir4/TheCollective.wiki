@@ -6,9 +6,9 @@
 ### Users:
 * /api/users/:userId
 ### Items
-* /api/items/new - create a pin
-* /api/items/:itemId - show pin
-* /api/items/:itemId/edit - update pin
+* /api/items/new - create a item
+* /api/items/:itemId - show item
+* /api/items/:itemId/edit - update item
 ### Collection:
 * /api/collection/new - create a board
 * /api/collections/:collectionId - show board
