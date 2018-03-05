@@ -1,35 +1,45 @@
 ## Users Table
-id, integer<br />
-username, string,<br />
-password_digest, string<br />
-followed_by_id, integer<br />
-timestamps<br />
+| column name   | date type     | details                   |
+| ------------- |:------------- | :-------------------------|
+| id            | integer       | not null, primary key     |
+| username      | string        | not null, indexed         |
+| email         | string        | not null, indexed, unique |
+| img_url       | string        | not null                  |
+| session_token | string        | not null, indexed, unique |
+| created_at    | datetime      | not null                  |
+| updated_at    | datetime      | not null                  |
+
+
+* references Users Table
 <br />
-has_many followings, collections<br />
-has_many items through collections<br />
+* has_many followings, collections, referenced by Users Table
+* has_many items through collections, referenced by Collections Table
 <br />
+
 ## Collections Table<br />
-id, integer<br />
-title, integer<br />
-author_id, integer<br />
-timestamps<br />
+
+| column name   | date type     | details                   |
+| ------------- |:------------- | :-------------------------|
+| id            | integer       | not null, primary key     |
+| title         | string        | not null, indexed         |
+| author_id     | integer       | not null, indexed         |
+| created_at    | datetime      | not null                  |
+| updated_at    | datetime      | not null                  |
+
 <br />
-has_many items<br />
+* has_many items, referenced by Items Table
 <br />
+
 ## Items Table<br />
-id, integer<br />
-image_url, string,<br />
-title, string,<br />
-description, string<br />
-collection_id, integer<br />
-timestamps<br />
 
-## Join Tables<br />
+| column name   | date type     | details                   |
+| ------------- |:------------- | :-------------------------|
+| id            | integer       | not null, primary key     |
+| title         | string        | not null, indexed         |
+| description   | text          | not null                  |
+| collection_id | integer       | not null, indexed         |
+| created_at    | datetime      | not null                  |
+| updated_at    | datetime      | not null                  |
+<br />
 
-### Users to boards<br />
-author_id, integer<br />
-collection_id, integer<br />
-
-### Collections to items<br />
-collection_id, integer<br />
-item_id, integer <br />
+* collection_id references Collections Table
