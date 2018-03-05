@@ -12,7 +12,9 @@ App
 - MainPage
 
 ## SessionFormContainer
-- SessionForm
+-For SignUp: ItemIndex
+- SessionFormContainer
+  - SessionForm
 
 ## Profile
 - UserInfoContainer
