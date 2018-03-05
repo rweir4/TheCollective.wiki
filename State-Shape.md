@@ -3,21 +3,24 @@
   entities: {
     users: {
       id: ,
-      username: ,
-      boards_ids: [],
+      firstname: ,
+      lastname: ,
+      collections_ids: [],
       follows_ids: [],
       followers_ids: []
     },
-    Boards: {
+    Collections: {
       id: ,
-      name: ,
-      pin_ids: []
+      title: ,
+      item_ids: []
     },
-    Pins: {
+    Items: {
       id: ,
       image_url: ,
       title: ,
       description: ,
+      board_id: ,
+      author_id: ,
     }
   },
   ui: {
@@ -26,7 +29,8 @@
   },
   errors: {
     login:
-    PinForm:
+    ItemForm:
+    CollectionsForm:
   },
   session: {
     id:
