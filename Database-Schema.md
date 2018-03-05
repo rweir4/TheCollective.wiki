@@ -24,7 +24,7 @@ description, string<br />
 collection_id, integer<br />
 timestamps<br />
 
-##Join Tables<br />
+## Join Tables<br />
 <br />
 ### users to boards<br />
 author_id, integer<br />
