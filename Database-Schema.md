@@ -8,7 +8,7 @@ timestamps<br />
 has_many followings, collections<br />
 has_many items through collections<br />
 <br />
-##Collections Table<br />
+## Collections Table<br />
 id, integer<br />
 title, integer<br />
 author_id, integer<br />
