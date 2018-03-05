@@ -10,9 +10,9 @@
 * /api/items/:itemId - show item
 * /api/items/:itemId/edit - update item
 ### Collection:
-* /api/collection/new - create a board
-* /api/collections/:collectionId - show board
-* /api/collections/:collectionId/edit - update board
+* /api/collection/new - create a collection
+* /api/collections/:collectionId - show collection
+* /api/collections/:collectionId/edit - update collection
 
 # Backend:
 ### Users:
