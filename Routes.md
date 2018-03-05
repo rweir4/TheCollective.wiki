@@ -17,6 +17,7 @@
 # Backend:
 ### Users:
 * GET /api/users - returns user information for the user search feature
+* GET /api/users/:id - returns user information for single user
 * POST /api/users - sign up
 
 ### Items:
