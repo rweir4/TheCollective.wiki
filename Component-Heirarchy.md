@@ -8,9 +8,7 @@ App
     - HomeButton
     - ExploreButton
     - ProfileButton
-    - SettingsDropdown
-      - ProfileSettingsLink
-      - LogoutButton
+    - LogoutButton
 - MainPage
 
 ## SessionFormContainer
