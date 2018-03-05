@@ -4,6 +4,7 @@
 * /signup
 * /feed
 ### Users:
+* /api/users
 * /api/users/:userId
 ### Items
 * /api/items/new - create a item
