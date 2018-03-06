@@ -29,9 +29,9 @@
     loading: true/false
   },
   errors: {
-    login:
-    ItemForm:
-    CollectionsForm:
+    session:
+    Items:
+    Collections:
   },
   session: {
     id:
