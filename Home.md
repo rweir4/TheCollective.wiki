@@ -7,6 +7,6 @@ Welcome to the TheCollective wiki!
 + [MVP list](mvp-list)
 + [Schema](schema)
 + [Routes](routes)
-+ [Sample State](sample-state)
++ [State Shape](state-shape)
 + [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
