@@ -5,6 +5,7 @@
       id: ,
       firstname: ,
       lastname: ,
+      username: , 
       collections_ids: [],
       follows_ids: [],
       followers_ids: []
