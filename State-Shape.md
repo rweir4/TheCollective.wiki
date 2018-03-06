@@ -5,7 +5,7 @@
       id: ,
       firstname: ,
       lastname: ,
-      username: , 
+      email: , 
       collections_ids: [],
       follows_ids: [],
       followers_ids: []
@@ -35,7 +35,7 @@
   },
   session: {
     id:
-    username:
+    email:
   }
 }
 ```
