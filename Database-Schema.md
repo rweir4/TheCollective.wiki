@@ -31,6 +31,7 @@
 <br />
 
 * has_many items, referenced by Items Table
+* one collection title per author
 <br />
 
 ## Items Table<br />
@@ -38,7 +39,6 @@
 | column name   | date type     | details                   |
 | ------------- |:------------- | :-------------------------|
 | id            | integer       | not null, primary key     |
-| title         | string        | not null, indexed         |
 | description   | text          | not null                  |
 | collection_id | integer       | not null, indexed         |
 | created_at    | datetime      | not null                  |
