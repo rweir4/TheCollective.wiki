@@ -27,6 +27,12 @@
   ui: {
     settingsDropdown: true/false,
     loading: true/false
+    modal: {
+      createItemModal,
+      createBoardModal,
+      editItemModal,
+      editBoardModal
+    }
   },
   errors: {
     session:
