@@ -28,10 +28,10 @@
     settingsDropdown: true/false,
     loading: true/false
     modal: {
-      createItemModal,
-      createBoardModal,
-      editItemModal,
-      editBoardModal
+      createItem,
+      createBoard,
+      editItem,
+      editBoard
     }
   },
   errors: {
