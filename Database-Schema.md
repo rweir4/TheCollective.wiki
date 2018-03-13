@@ -35,6 +35,13 @@
 * one collection title per author
 <br />
 
+## Join Table for collections to pins
+
+| column name   | date type     | details                   |
+| ------------- |:------------- | :-------------------------|
+| collection_id | integer       | not null, foreign key     |
+| item_id       | integer       | not null, foreign key     |
+
 ## Items Table<br />
 
 | column name   | date type     | details                   |
