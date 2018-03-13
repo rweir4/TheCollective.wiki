@@ -7,6 +7,7 @@
       lastname: ,
       email: , 
       collections_ids: [],
+      item_ids: [],
       follows_ids: [],
       followers_ids: []
     },
