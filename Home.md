@@ -2,10 +2,10 @@ Welcome to the TheCollective wiki!
 
 # The Collective Proposal
 
-[TheCollective Heroku]() (this link doesn't work yet)
+[TheCollective Heroku](https://the-collective-app.herokuapp.com/)
 
 + [MVP list](mvp-list)
-+ [Schema](schema)
++ [Schema](database schema)
 + [Routes](routes)
 + [State Shape](state-shape)
 + [Component Hierarchy](component-hierarchy)
