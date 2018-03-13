@@ -12,6 +12,13 @@
 | updated_at    | datetime      | not null                  |
 
 
+## Join Table for collections to pins
+
+| column name   | date type     | details                   |
+| ------------- |:------------- | :-------------------------|
+| follower_id   | integer       | not null, foreign key     |
+| followee_id   | integer       | not null, foreign key     |
+
 * references Users Table
 <br />
 
